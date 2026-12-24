@@ -19,12 +19,14 @@ Já para o algoritmo Gale-Shapley adaptado para o emparelhamento estável máxim
 <p align="center"><img src="media/pseudocode_algoritmo_adaptado.PNG" alt="pseudocode_algorithm" style="width:65%;"/></p>
 
 ## Compilação
+
+Requer apenas Python 3, sem dependências.
 Para utilizar o projeto desenvolvido, certifique-se que os arquivos .py e .txt estão na mesma pasta.
 
 Depois, compile o arquivo .py no terminal.
 
 ```console
-python tag_p2_202033202.py
+python3 tag_p2_202033202.py
 ```
 
 ## Resultados
@@ -40,3 +42,10 @@ Após a compilação, serão imprimidas informações sobre o emparelhamento má
 
 ## License
 [MIT](https://choosealicense.com/licenses/mit/)
+
+---
+
+> **Sobre esta versão:** o projeto original foi feito sem IA. Em 24/12/2026, o repositório foi revitalizado com auxílio de IA (Claude). [Ver a versão original](https://github.com/ciriatico/Gale-Shapley-Algorithm/tree/v1.0.0).
+>
+> O que a IA fez:
+> - Conferiu que o programa ainda roda (Python 3.12) e completou as instruções de execução. O código não mudou.
